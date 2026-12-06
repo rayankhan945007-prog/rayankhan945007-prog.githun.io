@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="emBg" cx="50%" cy="22%" r="80%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="55%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#022C22" />
+    </radialGradient>
+    <linearGradient id="coinGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="60%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#6EE7B7" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#emBg)" />
+  <path d="M132 232L256 128L380 232" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="308" y="138" width="28" height="56" rx="4" fill="#FFFFFF" />
+  <path d="M160 384L246 184H268L352 384H306L288 338H224L206 384H160ZM237 298H275L256 244L237 298Z" fill="#FFFFFF" />
+  <circle cx="304" cy="272" r="32" fill="url(#coinGold)" stroke="#022C22" stroke-width="6" />
+  <path d="M242 330C278 328 318 308 352 266" stroke="#6EE7B7" stroke-width="16" stroke-linecap="round" />
+  <path d="M326 264L358 258L354 290" fill="#6EE7B7" />
+</svg>
